@@ -120,33 +120,35 @@ require __DIR__ . '/includes/head.php';
                   <div>
                   <h3 class="pb-2 underline">Front-End</h3>
                       <ul class="text-orange-100">
-                          <li>CSS</li>
-                          <li>HTML</li>
-                          <li>Javascript</li>
-                          <li>Tailwind</li>
-                          <li>TypeScript</li>
+                        <li>CSS</li>
+                        <li>HTML</li>
+                        <li>JavaScript</li>
+                        <li>Tailwind</li>
+                        <li>TypeScript</li>
                       </ul>
                   </div>
                   
                   <div>
                   <h3 class="pb-2 underline">Server-Side</h3>
                       <ul class="text-orange-100">
-                          <li>MySQL</li>
-                          <li>Node.js</li>
-                          <li>PHP</li>
+                        <li>Apache / .htaccess</li>
+                        <li>MySQL</li>
+                        <li>PDO</li>
+                        <li>PHP</li>
                       </ul>
                   </div>
 
                   <div>
-                  <h3 class="pb-2 underline">Tools & Design</h3>
+                  <h3 class="pb-2 underline">Tools &amp; Design</h3>
                       <ul class="text-orange-100">
-                          <li>Adobe CC Pro</li>
-                          <li>Figma</li>
-                          <li>Git / GitHub</li>
-                          <li>phpMyAdmin</li>
-                          <li>Vite</li>
-                          <li>Xampp</li>
-                          
+                        <li>Adobe CC Pro</li>
+                        <li>cPanel / Bluehost</li>
+                        <li>Figma</li>
+                        <li>Git / GitHub</li>
+                        <li>Node.js</li>
+                        <li>phpMyAdmin</li>
+                        <li>Vite</li>
+                        <li>XAMPP</li>
                       </ul>
                   </div>
                 </div>
