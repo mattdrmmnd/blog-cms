@@ -30,7 +30,7 @@ require __DIR__ . '/includes/head.php';
                   </div>
                   
                   <div>
-                    <p class="text-base sm:text-md max-w-lg border-l border-solid border-xlight-purple pl-5 ml-5 leading-10 tracking-wider">
+                    <p class="text-base max-w-lg border-l border-solid border-xlight-purple pl-5 ml-5 leading-10 tracking-wider">
                       <i>
                         Humanity is vast, but the subjects that occupy people’s attention are surprisingly few. Across cultures and generations, people return to the same essential questions, and in their first new book in over a decade, Esther and Jerry Hicks present new Teachings of Abraham to help answer them.
                       </i>

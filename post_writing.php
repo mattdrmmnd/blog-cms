@@ -94,7 +94,7 @@ require __DIR__ . '/includes/head.php';
               
               </a>
               
-              <p class="text-md"><?= date('M j, Y', strtotime($morePost["published_at"])) ?></p>
+              <p class="text-base"><?= date('M j, Y', strtotime($morePost["published_at"])) ?></p>
             </li>
 
           <?php endforeach; ?>
