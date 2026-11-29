@@ -1,0 +1,94 @@
+# Builds the site and copies it to the live server (Bluehost, the mtd/ folder).
+#
+# - Pushing a version tag (git push origin v0.1.1) deploys for real.
+# - Running it by hand from the Actions tab ("Run workflow") is always a
+#   dry run: rsync lists what it would change and changes nothing.
+#
+# The server login comes from the repo's six DEPLOY_* secrets.
+
+name: Deploy
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+# The workflow only needs to read the repo.
+permissions:
+  contents: read
+
+# Never run two deploys at the same time.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    env:
+      # "true" for a run started by hand, "false" for a pushed tag.
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' }}
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install packages
+        run: npm ci
+
+      - name: Build CSS and JS
+        run: npm run build
+
+      # Copy only the files the live site needs into deploy/.
+      # Same list as the v0.1.0 zip: no src/, node_modules/, docs or configs.
+      - name: Stage the site files
+        run: |
+          mkdir deploy
+          cp index.php post_previews_reading.php post_previews_writing.php post_writing.php deploy/
+          cp -r admin includes public build deploy/
+          rm deploy/admin/request_access.php
+
+      - name: Set up the SSH key
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy_key
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/deploy_key ~/.ssh/known_hosts
+
+      # No --delete: files on the server that aren't in deploy/ are left alone,
+      # so the uploaded images and the server-only files are never removed.
+      # The --exclude lines are a second guard, so those files can't be
+      # overwritten either, even if one is ever added to the repo by mistake.
+      - name: Copy to the server
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            DRY="--dry-run"
+            echo "DRY RUN: nothing on the server will change."
+          else
+            DRY=""
+          fi
+
+          rsync -rlz --checksum --itemize-changes $DRY \
+            --exclude=/.htaccess \
+            --exclude=/.user.ini \
+            --exclude=/php.ini \
+            --exclude=/.ftpquota \
+            --exclude=/includes/dbh.inc.php \
+            -e "ssh -i ~/.ssh/deploy_key -p $DEPLOY_PORT" \
+            deploy/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH"
