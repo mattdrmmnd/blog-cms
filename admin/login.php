@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 $pageTitle = 'ADMIN - Login';
 $bodyClass = 'home flex flex-col min-h-screen bg-cover bg-center bg-fixed font-instrument text-white';
-$headerMessage = 'Please LOGIN to get started !';
+$headerMessage = 'LOGIN to get started !';
 
 require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/config.session.inc.php';
