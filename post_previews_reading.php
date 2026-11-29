@@ -26,7 +26,7 @@ require __DIR__ . '/includes/head.php';
                       </span> 
                       The Art of Allowing</a>
                     </h2>
-                    <p class="text-sm mt-2 pb-4">Dec 8, 2026</p>
+                    <p class="text-sm mt-2 pb-4 tracking-wider pl-5">Dec 8, 2026</p>
                   </div>
                   
                   <div>

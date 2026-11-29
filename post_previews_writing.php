@@ -32,7 +32,7 @@ require __DIR__ . '/includes/head.php';
               <h2 class="font-normal text-xl text-xlight-purple hover:text-white tracking-wider">
                 <a href="<?= BASE_URL ?>post_writing.php?id=<?= $post["id"] ?>"><?= htmlspecialchars($post["title"]) ?></a>
               </h2>
-              <p class="text-sm mt-2"><?= date('M j, Y', strtotime($post["published_at"])) ?></p>
+              <p class="text-sm mt-2 tracking-wider"><?= date('M j, Y', strtotime($post["published_at"])) ?></p>
             </div>
 
             <p class="text-base mt-4 max-w-lg tracking-wider">

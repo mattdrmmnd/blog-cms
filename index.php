@@ -89,14 +89,14 @@ require __DIR__ . '/includes/head.php';
                       <span class="sr-only">Pinned:</span>
                       <?php endif; ?>
 
-                      <p class="text-xlight-purple hover:text-light-purple text-xl">
+                      <p class="text-xlight-purple hover:text-light-purple text-xl tracking-wider">
                         <?= htmlspecialchars($recentPost["title"]) ?>
                       </p>
                     </div>
                   
                   </a>
                   
-                  <p class="text-base"><?= date('M j, Y', strtotime($recentPost["published_at"])) ?></p>
+                  <p class="text-base tracking-wider"><?= date('M j, Y', strtotime($recentPost["published_at"])) ?></p>
                 </li>
 
               <?php endforeach; ?>
