@@ -176,6 +176,15 @@ When the user works on the backend, or asks what's left, remind them of this che
 - **User Edit link:** in `admin/users.php`, the Edit link points to `users_edit_current.php` for local testing only. Switch it to the PHP edit page with the user's id (e.g. `users_form.php?id=1`).
 - **Access request "Add user" link:** in `admin/requests.php`, each row's "Add user" link points to `users_add_new.php`. Switch it to the PHP add-user page with the request id (e.g. `users_form.php?request_id=1`) so the name and email are filled in, and delete the request once the user is created.
 
+## Live site
+
+- **Launched 2026-11-28 as v0.1.0** at https://matt-the.dev/ on Bluehost (moving to another host in summer 2027).
+- The domain's **document root is the `mtd/` folder** (`/home3/<user>/matt-the.dev/mtd`), so the site files live in `mtd/` but the URL is the domain root and `BASE_URL` is `/`. `matt-the.dev/mtd` is a 404 on purpose.
+- Server-only files in `mtd/`, never in git and never to be overwritten or deleted: `.htaccess` (the https redirect at the top, then cPanel's PHP settings and the `ea-php85` handler block), `.user.ini`, `php.ini`, `.ftpquota`, and `includes/dbh.inc.php` (the live database credentials).
+- PHP 8.5, set in MultiPHP Manager. PHP settings are changed only in the MultiPHP INI Editor: `display_errors` Off, `log_errors` On, `error_log` in `php_logs/` in the home folder (outside the web root), `upload_max_filesize` 2M, `post_max_size` 8M, and `session.gc_maxlifetime` 14400, because cPanel's session cleanup job ignores the `ini_set()` in `config.session.inc.php`.
+- The live database user has only `SELECT`, `INSERT`, `UPDATE` and `DELETE`. Table changes are made in cPanel's phpMyAdmin after a backup. Never import the local database over the live one.
+- **Deploying v0.1.0 was manual:** a zip made from the tag with `git archive` plus `build/`, uploaded and extracted in `mtd/`. Next is a GitHub Action that builds and deploys on a pushed version tag.
+
 ## When deploying to production
 
 When the user says they're ready to put the site on a remote host (e.g. Bluehost), remind them of this checklist:
