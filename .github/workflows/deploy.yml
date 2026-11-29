@@ -90,5 +90,6 @@ jobs:
             --exclude=/php.ini \
             --exclude=/.ftpquota \
             --exclude=/includes/dbh.inc.php \
+            --exclude=/includes/dbh.inc.example.php \
             -e "ssh -i ~/.ssh/deploy_key -p $DEPLOY_PORT" \
             deploy/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH"
