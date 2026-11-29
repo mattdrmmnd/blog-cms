@@ -163,7 +163,7 @@ require __DIR__ . '/includes/head.php';
         <div class="px-12 sm:px-8 py-12 bg-black/50 rounded-xl">
           <h2 class="font-normal text-xl text-center text-white tracking-wider">Recent Posts</h2>
 
-          <div class="flex flex-col max-w-2xl mx-auto mt-3 pb-8 px-12">
+          <div class="flex flex-col max-w-2xl mx-auto mt-3 pb-8 px-1 sm:px-12">
             <ul>
             
               <?php foreach ($recentPosts as $recentPost): ?>
@@ -171,10 +171,10 @@ require __DIR__ . '/includes/head.php';
                 <li class="flex flex-col sm:flex-row justify-between border-b-[0.25px] border-solid border-gray-800 py-4">
                   <a href="<?= BASE_URL ?>post_writing.php?id=<?= $recentPost["id"] ?>">
                     
-                    <div class="flex flex-row gap-1">
+                    <div class="relative">
 
                       <?php if ($recentPost["pinned_at"]): ?>
-                      <span class="material-symbols-outlined text-orange-200" aria-hidden="true">
+                      <span class="material-symbols-outlined text-orange-200 absolute right-full top-0.5 mr-1" aria-hidden="true">
                         keep
                       </span>
                       <span class="sr-only">Pinned:</span>
