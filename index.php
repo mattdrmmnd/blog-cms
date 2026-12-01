@@ -144,7 +144,7 @@ require __DIR__ . '/includes/head.php';
                 </div>
 
                   <p class="mt-8">B.S., Digital Arts &amp; Design,<br class="sm:hidden">
-                    <a href="https://www.fullsail.edu/degrees/digital-arts-design-bachelor-degree-program" class="text-xlight-purple hover:text-white" target="_blank" rel="noopener noreferrer">Full Sail University</a>.
+                    <a href="https://www.fullsail.edu/degrees/digital-arts-design-bachelor-degree-program" class="text-xlight-purple hover:text-white" target="_blank" rel="noopener noreferrer">Full Sail University</a>
                   </p>
                 </div>
 
@@ -189,6 +189,7 @@ require __DIR__ . '/includes/head.php';
                         <li>cPanel / Bluehost</li>
                         <li>Figma</li>
                         <li>Git / GitHub</li>
+                        <li>GitHub Actions (CI/CD)</li>
                         <li>Node.js</li>
                         <li>phpMyAdmin</li>
                         <li>Vite</li>
