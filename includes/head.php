@@ -8,6 +8,9 @@ require_once __DIR__ . '/config.php';
 // Used to set title and body on pages that forget to do it
 $pageTitle = $pageTitle ?? 'Matt The Dev';
 $pageDescription = $pageDescription ?? ''; // Google will write the fallback
+$ogUrl = $ogUrl ?? '';
+$ogImage = $ogImage ?? '';
+$ogImageAlt = $ogImageAlt ?? '';
 $bodyClass = $bodyClass ?? 'flex flex-col min-h-screen font-instrument text-white';
 
 // Resumes a session only when the browser has one
@@ -26,6 +29,21 @@ if (isset($_COOKIE[session_name()])) //PHPSESSID
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="darkreader-lock">
     <meta name="color-scheme" content="dark">
+
+    <!--Featured image meta for social media posts-->
+    <?php if ($ogUrl !== ''): ?>
+      <meta name="twitter:card" content="summary_large_image">
+      <meta property="og:type" content="article">
+      <meta property="og:title" content="<?= htmlspecialchars($pageTitle) ?>">
+      <meta property="og:description" content="<?= htmlspecialchars($pageDescription) ?>">
+      <meta property="og:url" content="<?= htmlspecialchars($ogUrl) ?>">
+      
+      <?php if ($ogImage !== ''): ?>
+        <meta property="og:image" content="<?= htmlspecialchars($ogImage) ?>">
+        <meta property="og:image:alt" content="<?= htmlspecialchars($ogImageAlt) ?>">
+      <?php endif; ?>
+    <?php endif; ?>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">

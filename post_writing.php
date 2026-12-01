@@ -5,6 +5,7 @@ $activePage = 'writing';
 $ariaCurrent = 'true';
 
 require_once __DIR__ . '/includes/dbh.inc.php';
+require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/posts_model.inc.php';
 require_once __DIR__ . '/includes/posts_view.inc.php';
 
@@ -20,6 +21,12 @@ if (!$post) {
 $pageTitle = $post["title"] . ' - Matt The Dev';
 
 $pageDescription = post_excerpt($post["body"], 155);
+
+$ogImage = $post["featured_image"] ? SITE_URL . BASE_URL . 'public/uploads/blog/' . $post["featured_image"] : null;
+
+$ogImageAlt = $post["featured_image_alt"];
+
+$ogUrl = SITE_URL . BASE_URL . 'post_writing.php?id=' . $post["id"];
 
 $paragraphs = preg_split('/\R{2,}/', $post["body"]);
 

@@ -8,3 +8,5 @@
 $isLocal = ($_SERVER["HTTP_HOST"] ?? '') === 'localhost';
 
 define('BASE_URL', $isLocal ? '/blog-cms/' : '/');
+
+define('SITE_URL', $isLocal ? 'http://localhost' : 'https://matt-the.dev');
