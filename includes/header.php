@@ -1,5 +1,5 @@
 <?php require_once __DIR__ . '/config.php'; ?>
-    <header class="max-w-5xl mx-auto px-5 py-3 sm:min-h-40 grid grid-cols-[auto_1fr] items-center gap-y-8 sm:grid-rows-[auto_1fr] sm:gap-y-2">
+    <header class="max-w-3xl mx-auto px-5 py-3 sm:min-h-40 grid grid-cols-[auto_1fr] items-center gap-y-8 sm:grid-rows-[auto_1fr] sm:gap-y-2">
 
       <div class="col-start-2 row-start-1 justify-self-end flex items-center gap-2 mb-2 sm:mt-2">
 
