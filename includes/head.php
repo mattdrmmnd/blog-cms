@@ -1,11 +1,17 @@
 <?php
 // Opens the page: doctype, <head> and the <body> tag
 // Set these before including this file:
-//   $pageTitle  the <title> text
-//   $bodyClass  classes for the <body> tag
+//   $pageTitle        the <title> text
+//   $bodyClass        classes for the <body> tag
+//   $pageDescription  optional: the meta description (and og:description)
+// Optional, for social cards (post pages only), full URLs built with SITE_URL:
+//   $ogUrl            the page's own address; prints the og: tags when set
+//   $ogImage          the featured image; adds og:image when set
+//   $ogImageAlt       the image's alt text
+
 require_once __DIR__ . '/config.php';
 
-// Used to set title and body on pages that forget to do it
+// Defaults for anything the page didn't set (?? also turns null into the default)
 $pageTitle = $pageTitle ?? 'Matt The Dev';
 $pageDescription = $pageDescription ?? ''; // Google will write the fallback
 $ogUrl = $ogUrl ?? '';
@@ -30,7 +36,7 @@ if (isset($_COOKIE[session_name()])) //PHPSESSID
     <meta name="darkreader-lock">
     <meta name="color-scheme" content="dark">
 
-    <!--Featured image meta for social media posts-->
+    <!--Social card (Open Graph) tags, set by post pages-->
     <?php if ($ogUrl !== ''): ?>
       <meta name="twitter:card" content="summary_large_image">
       <meta property="og:type" content="article">
