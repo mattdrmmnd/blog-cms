@@ -56,6 +56,19 @@ jobs:
           cp -r admin includes public build deploy/
           rm deploy/admin/request_access.php
 
+      # The repo's includes/version.php says 'dev'. The deployed copy gets the
+      # tag name (e.g. v0.1.2), so the footer always shows the live version.
+      # A pushed tag must look like vX.Y.Z, or the deploy stops here.
+      - name: Write the version
+        run: |
+          VERSION="$GITHUB_REF_NAME"
+          if [ "$DRY_RUN" = "false" ] && ! [[ "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Tag '$VERSION' isn't in the form vX.Y.Z. Not deploying."
+            exit 1
+          fi
+          printf "<?php\n\nconst APP_VERSION = '%s';\n" "$VERSION" > deploy/includes/version.php
+          cat deploy/includes/version.php
+
       - name: Set up the SSH key
         env:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
