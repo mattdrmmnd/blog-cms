@@ -18,15 +18,18 @@ require __DIR__ . '/includes/head.php';
            
               <div class="flex flex-col mt-4 m-auto pb-17">
                   
-                  <div class="">
+                  <div>
                     <h2 class="font-normal text-xl text-xlight-purple hover:text-white tracking-wider">
-                      <a href="https://abraham-hicks.com/the-art-of-allowing-book/" target="_blank">
-                      <span class="material-symbols-outlined text-white">
+                      <a href="https://abraham-hicks.com/the-art-of-allowing-book/" target="_blank" rel="noopener noreferrer">
+                      The Art of Allowing
+                      <span class="material-symbols-outlined text-white relative top-1 text-xl!">
                         call_made
-                      </span> 
-                      The Art of Allowing</a>
+                      </span>
+                      </a>
                     </h2>
-                    <p class="text-sm mt-2 pb-4 tracking-wider pl-5">Nov 28, 2026</p>
+
+                    <p class="text-sm mt-2 pb-4 tracking-wider">Nov 28, 2026</p>
+                  
                   </div>
                   
                   <div>
@@ -38,12 +41,12 @@ require __DIR__ . '/includes/head.php';
                   </div>
               
                   <p class="text-base mt-10 max-w-lg leading-10 tracking-wider">
-                   I'm really looking forward to reading this book on Dec 8th. It's a self-help read by #1 New York Times best-selling authors, Ester and Jerry Hicks. It follows in a series of books that focus on Law of Attraction. This one reminds us that you get what you think about and how to tune into your desires. I'll update this passage once I've finished the book ! 
+                   I'm really looking forward to reading this book on Dec 8th. It's a self-help read by #1 New York Times best-selling authors, Esther and Jerry Hicks. It follows in a series of books that focus on the Law of Attraction. This one reminds us that we get what we think about and how to tune into your desires. I'll update this passage once I've finished the book! 
                   </p>
                   
                   <div class="flex flex-row gap-2 justify-end items-center mt-5">
-                     <a href="https://abraham-hicks.com/the-art-of-allowing-book/"  aria-label="Read more: The Art of Allowing" target="_blank" class="flex text-xlight-purple hover:text-white gap-1 tracking-wider">Read more 
-                    <span class="material-symbols-outlined text-white">
+                     <a href="https://abraham-hicks.com/the-art-of-allowing-book/" aria-label="Read more: The Art of Allowing" target="_blank" rel="noopener noreferrer" class="flex text-xlight-purple hover:text-white gap-1 tracking-wider">Read more 
+                    <span class="material-symbols-outlined text-white text-xl!">
                         call_made
                     </span> 
                   </a>
