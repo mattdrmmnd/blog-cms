@@ -117,7 +117,7 @@ require __DIR__ . '/includes/head.php';
                   
                   <img src="<?= BASE_URL ?>public/images/avatar.webp" alt="Matt's profile image: a hand-drawn M and @ symbol" class="w-15 h-15 rounded-full object-cover" />
                   
-                  <div>
+                  <div class="text-center sm:text-left">
                     <p class="text-lg tracking-wider"><b>Location: </b>The Valley, AZ</p>
                     <p class="text-base max-w-71 tracking-wider mt-1">Contact me: <a href="mailto:matt@optmzd.net" class="text-xlight-purple hover:text-white" rel="noopener noreferrer">matt@optmzd.net</a></p>
                   </div>
@@ -125,7 +125,7 @@ require __DIR__ . '/includes/head.php';
                 </div> 
                 
                 <div class="flex flex-col mt-7 pb-8 max-w-lg text-lg tracking-wider leading-10">
-                  <p class="pb-8">Full-stack web developer and owner of OPTMZD. I build secure, database-driven web applications, from the database to the front end.</p>
+                  <p class="pb-8">Full-Stack Web Developer and owner of OPTMZD. I build secure, database-driven web applications, from the database to the front end.</p>
                   <p class="pb-8">I designed and built this blog CMS from scratch in raw PHP and MySQL, with an authenticated admin panel and a public front end. Next, I'm rebuilding the OPTMZD company site in the TALL stack, followed by a SaaS MVP app, planned for spring.</p>
                   
 
