@@ -33,12 +33,17 @@ Built with help from Claude Code, which I used for explanations, planning and co
     - [x] A flash message for each button (saved, published, updated, unpublished)
   - [x] Public post pages (post list and single post page; pagination comes later)
   - [x] Recent Posts on the home page, with one post pinned from the admin list
+  - [x] Social cards: Open Graph tags, so a shared post link shows its title, excerpt and featured image on X (v0.1.2)
 - [x] Deployed to production at [matt-the.dev](https://matt-the.dev/) (v0.1.0, 2026-11-28)
-- [x] Automated deploys with GitHub Actions: pushing a version tag builds the site and copies it to the server over SSH with rsync (v0.1.1)
+- [x] Automated deploys with GitHub Actions: pushing a version tag builds the site and copies it to the server over SSH with rsync (v0.1.1). The Action writes the tag name into the footer, so the live site always shows its version (v0.1.2)
 
 ### Planned
-- Pagination on the post list
-- After launch: reading posts, user management, access requests and site settings, released as they're finished on the way to v1.0.0
+In this order:
+1. **v0.2.0:** Markdown in post bodies (`league/commonmark` in safe mode, installed with Composer)
+2. **v0.3.0:** reading posts (database table, admin form, public page)
+3. Pagination on the post list, once there are more than about 10 posts
+
+After that, user management, access requests and site settings, released as they're finished on the way to v1.0.0. Also planned:
 - Categories and comments tables
 - JSON endpoints for features that don't reload the page (e.g. draft autosave)
 
