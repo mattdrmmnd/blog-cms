@@ -12,30 +12,17 @@ Built with help from Claude Code, which I used for explanations, planning and co
 
 **Stack:** Vite, Tailwind CSS v4, TypeScript, Figma. Backend: PHP (PDO) and MySQL (in progress). Deploys: GitHub Actions.
 
-**Security:** prepared statements for every query, CSRF tokens on every form that saves data, passwords hashed with `password_hash()`, hardened session cookies with inactivity timeouts, and login attempt limiting.
+**Live at [matt-the.dev](https://matt-the.dev/).** What changed in each release is in the [changelog](CHANGELOG.md).
 
-### Status
-- [x] Visual design in Figma
-- [x] Vite and Tailwind setup
-- [x] Client-side frontend
-- [x] Admin / CMS frontend
-- [x] Apache htdocs migration / server-side preparation
-- [x] Login system and sessions (login, logout, protected admin pages, "Keep me logged in", inactivity timeouts, CSRF tokens, login attempt limiting)
-- [x] Blog posts
-  - [x] Database table
-  - [x] Admin list with trash, restore and permanent delete
-  - [x] New post saving (draft or publish), with a session keep-alive while typing
-  - [x] Featured image upload (type and size checks, random file names, the old file deleted when it's replaced, removed or the post is deleted)
-  - [x] Edit form, merged with the new post form
-    - [x] Load a post into the form, update its text and status
-    - [x] Keep, replace or remove the featured image
-    - [x] Save draft returns to the edit form, Publish goes to the list
-    - [x] A flash message for each button (saved, published, updated, unpublished)
-  - [x] Public post pages (post list and single post page; pagination comes later)
-  - [x] Recent Posts on the home page, with one post pinned from the admin list
-  - [x] Social cards: Open Graph tags, so a shared post link shows its title, excerpt and featured image on X (v0.1.2)
-- [x] Deployed to production at [matt-the.dev](https://matt-the.dev/) (v0.1.0, 2026-11-28)
-- [x] Automated deploys with GitHub Actions: pushing a version tag builds the site and copies it to the server over SSH with rsync (v0.1.1). The Action writes the tag name into the footer, so the live site always shows its version (v0.1.2)
+### Features
+- **Public site:** home page with Recent Posts and one pinned post, post list, single post pages with featured images and "More posts", and a reading list page
+- **Social cards:** a shared post link shows its title, excerpt and featured image on X and other sites
+- **Post editor:** one form for new and existing posts, with drafts, publish, update and unpublish, and a session keep-alive while typing
+- **Featured images:** upload, replace or remove, with type and size checks and random file names; old files are deleted when they're no longer used
+- **Post management:** trash, restore and permanent delete, and pinning a post to the top of Recent Posts
+- **Login:** protected admin pages, "Keep me logged in" and inactivity timeouts
+- **Security:** prepared statements for every query, CSRF tokens on every form that saves data, passwords hashed with `password_hash()`, hardened session cookies and login attempt limiting
+- **Deploys:** pushing a version tag builds the site with GitHub Actions and copies it to the server over SSH with rsync; the footer shows the released version
 
 ### Planned
 In this order:

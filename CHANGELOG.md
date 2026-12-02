@@ -1,0 +1,52 @@
+# Changelog
+
+All notable changes to the site are listed here, newest first. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/): fixes bump the patch, new features bump the minor.
+
+## [Unreleased]
+
+## [0.1.2] - 2026-12-01
+
+### Added
+- Shared post links show a preview card on X and other sites, with the post's title, excerpt and featured image
+- The footer shows the site's current version
+- GitHub Actions (CI/CD) in the home page's Skills list
+
+### Changed
+- New favicon and a smaller, faster-loading bio image
+- Wider layout on large vertical monitors
+- Reading list: smaller link icons, book links open safely in a new tab, and the date lines up with the title
+- Copy and formatting updates on the home page and reading list
+
+### Removed
+- Unused images
+
+## [0.1.1] - 2026-11-29
+
+### Added
+- Releases are built and deployed automatically by GitHub Actions when a version tag is pushed
+
+### Changed
+- The public header keeps the logo and login controls on one row on phones, and the Logout button no longer shifts between the public and admin pages
+- The login page header matches the admin header
+- Home page layout reworked: Recent Posts moved up under GitHub Activity, cleaner text sizes and job titles on phones
+- The pin icon in Recent Posts sits outside the text, so every title lines up
+- Letter spacing on post titles and dates
+
+## [0.1.0] - 2026-11-28
+
+First public release at [matt-the.dev](https://matt-the.dev/). Earlier development history is in the git log.
+
+### Added
+- Public site: home page with Recent Posts and one pinned post, post list, single post pages with featured images and "More posts", and a reading list page
+- Admin CMS for blog posts: drafts, publishing, editing, unpublishing, featured image upload, replace and remove, trash, restore and permanent delete
+- Login with "Keep me logged in" and inactivity timeouts
+
+### Security
+- CSRF tokens on every form that saves data, and prepared statements for every query
+- Passwords hashed with `password_hash()`, hardened session cookies, and login attempt limiting
+- Uploaded images are checked by their real file type and size and saved under random names
+
+[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/mattdrmmnd/blog-cms/releases/tag/v0.1.0
