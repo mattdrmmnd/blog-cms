@@ -34,7 +34,9 @@
         <a href="https://optmzd.net" target="_blank" rel="noopener noreferrer" class="col-start-3 justify-self-end transition-colors hover:text-orange-200 text-xs mt-1 footer:mt-0">Powered by OPTMZD</a>
         
         <?php // See deploy.yml ?> 
-        <p class="col-start-3 text-white text-xs justify-self-end pb-2 footer:pb-0"><?= htmlspecialchars(APP_VERSION) ?></p>
+        <a href="https://github.com/mattdrmmnd/blog-cms/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" aria-label="<?= htmlspecialchars(APP_VERSION) ?> changelog" class="col-start-3 text-white text-xs hover:text-orange-200 justify-self-end pb-2 footer:pb-0 transition-colors">
+          <?= htmlspecialchars(APP_VERSION) ?>
+        </a>
       </div>
 
     </footer>
