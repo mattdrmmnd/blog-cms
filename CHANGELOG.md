@@ -6,6 +6,7 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ### Changed
 - The version number in the footer links to the changelog
+- The More link on the post list sits on the right
 
 ## [0.1.2] - 2026-12-01
 
