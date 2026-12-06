@@ -28,8 +28,6 @@ $ogImageAlt = $post["featured_image_alt"];
 
 $ogUrl = SITE_URL . BASE_URL . 'post_writing.php?id=' . $post["id"];
 
-$paragraphs = preg_split('/\R{2,}/', $post["body"]);
-
 $morePosts = get_more_posts($pdo, $post["id"]);
 
 require __DIR__ . '/includes/head.php';
@@ -45,7 +43,7 @@ require __DIR__ . '/includes/head.php';
     <section class="flex flex-col max-w-2xl mx-auto mt-3 px-12 sm:px-5">
       <div class="flex flex-col mt-4 m-auto pb-17">
 
-        <div class="">
+        <div>
           <h2 class="font-normal text-2xl sm:text-large text-xlight-purple tracking-wider">
               <?= htmlspecialchars($post["title"]) ?>
           </h2>
@@ -64,15 +62,10 @@ require __DIR__ . '/includes/head.php';
           
         <?php endif; ?>
 
-        
-        <?php foreach ($paragraphs as $paragraph): ?>
-
-          <p class="text-xl mt-4 max-w-2xl tracking-wider pb-8 leading-10">
-            <?= nl2br(htmlspecialchars($paragraph)) ?>
-          </p>
-
-        <?php endforeach; ?>
-      
+        <div class="text-xl mt-4 max-w-2xl tracking-wider leading-10">
+          <?php // No need for htmlspecialchars because the library does the escaping ?>
+          <?= post_markdown($post["body"]) ?>
+        </div>
       </div>
     </section>
 
