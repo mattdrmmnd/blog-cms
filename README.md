@@ -10,7 +10,7 @@ Built with help from Claude Code, which I used for explanations, planning and co
 
 &nbsp;
 
-**Stack:** Vite, Tailwind CSS v4, TypeScript, Figma. Backend: PHP (PDO) and MySQL (in progress). Deploys: GitHub Actions.
+**Stack:** Vite, Tailwind CSS v4, TypeScript, Figma. Backend: PHP (PDO), MySQL and Composer (in progress). Deploys: GitHub Actions.
 
 **Live at [matt-the.dev](https://matt-the.dev/).** What changed in each release is in the [changelog](CHANGELOG.md).
 
@@ -18,6 +18,7 @@ Built with help from Claude Code, which I used for explanations, planning and co
 - **Public site:** home page with Recent Posts and one pinned post, post list, single post pages with featured images and "More posts", and a reading list page
 - **Social cards:** a shared post link shows its title, excerpt and featured image on X and other sites
 - **Post editor:** one form for new and existing posts, with drafts, publish, update and unpublish, and a session keep-alive while typing
+- **Markdown:** post bodies are written in Markdown and converted with `league/commonmark` in safe mode, so typed HTML shows as text and `javascript:` links are removed; excerpts and meta descriptions are plain text
 - **Featured images:** upload, replace or remove, with type and size checks and random file names; old files are deleted when they're no longer used
 - **Post management:** trash, restore and permanent delete, and pinning a post to the top of Recent Posts
 - **Login:** protected admin pages, "Keep me logged in" and inactivity timeouts
@@ -26,9 +27,8 @@ Built with help from Claude Code, which I used for explanations, planning and co
 
 ### Planned
 In this order:
-1. **v0.2.0:** Markdown in post bodies (`league/commonmark` in safe mode, installed with Composer)
-2. **v0.3.0:** reading posts (database table, admin form, public page)
-3. Pagination on the post list, once there are more than about 10 posts
+1. **v0.3.0:** reading posts (database table, admin form, public page)
+2. Pagination on the post list, once there are more than about 10 posts
 
 After that, user management, access requests and site settings, released as they're finished on the way to v1.0.0. Also planned:
 - Categories and comments tables
@@ -37,9 +37,10 @@ After that, user management, access requests and site settings, released as they
 ### Running locally
 1. Install [XAMPP](https://www.apachefriends.org/) and put the project in `htdocs/blog-cms`, so it's served at http://localhost/blog-cms/.
 2. Run `npm install`, then `npm run build`. The `build/` folder isn't committed, so the pages have no CSS or JS until you build. While working, `npm run watch` rebuilds on every save.
-3. In phpMyAdmin, create a database named `dynamicblog`, select it, and import `database_schema.sql` from the Import tab. That creates the `users`, `login_attempts` and `blog_posts` tables, with no data.
-4. Copy `includes/dbh.inc.example.php` to `includes/dbh.inc.php` and fill in your database credentials. That file is gitignored.
-5. Add an admin user by hand, with a password hash made by `password_hash()`. There's no signup page.
+3. Install [Composer](https://getcomposer.org/) and run `composer install`. The `vendor/` folder isn't committed either, and the post pages need it for Markdown.
+4. In phpMyAdmin, create a database named `dynamicblog`, select it, and import `database_schema.sql` from the Import tab. That creates the `users`, `login_attempts` and `blog_posts` tables, with no data.
+5. Copy `includes/dbh.inc.example.php` to `includes/dbh.inc.php` and fill in your database credentials. That file is gitignored.
+6. Add an admin user by hand, with a password hash made by `password_hash()`. There's no signup page.
 
 &nbsp;
 

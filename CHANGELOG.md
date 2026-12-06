@@ -4,6 +4,8 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-06
+
 ### Added
 - Posts are written in Markdown: headings, bold and italic text, links, lists, quotes and code. Typed HTML shows as text.
 
@@ -53,7 +55,8 @@ First public release at [matt-the.dev](https://matt-the.dev/). Earlier developme
 - Passwords hashed with `password_hash()`, hardened session cookies, and login attempt limiting
 - Uploaded images are checked by their real file type and size and saved under random names
 
-[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/mattdrmmnd/blog-cms/releases/tag/v0.1.0
