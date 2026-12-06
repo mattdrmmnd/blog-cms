@@ -44,9 +44,9 @@ require __DIR__ . '/includes/head.php';
       <div class="flex flex-col mt-4 m-auto pb-17">
 
         <div>
-          <h2 class="font-normal text-2xl sm:text-large text-xlight-purple tracking-wider">
+          <h1 class="font-normal text-2xl sm:text-large text-xlight-purple tracking-wider">
               <?= htmlspecialchars($post["title"]) ?>
-          </h2>
+          </h1>
           <p class="text-sm mt-2 pb-1"><?= date('M j, Y', strtotime($post["published_at"])) ?></p>
           <p class="text-sm mt-2 pb-4">Written by <span class="text-xlight-purple"><?= htmlspecialchars($post["display_name"] ?? 'Matt The Dev') ?></span>.</p>
         </div>
@@ -62,7 +62,7 @@ require __DIR__ . '/includes/head.php';
           
         <?php endif; ?>
 
-        <div class="text-xl mt-4 max-w-2xl tracking-wider leading-10">
+        <div class="post-body text-xl mt-4 max-w-2xl tracking-wider leading-10">
           <?php // No need for htmlspecialchars because the library does the escaping ?>
           <?= post_markdown($post["body"]) ?>
         </div>

@@ -32,6 +32,104 @@ body {
     .button {
         @apply inline-block border border-light-purple/50 py-3 px-5 rounded-md hover:bg-dark-purple transition-colors;
     }
+
+    /* Markdown post body (post_writing.php). The wrapper div sets the text size and line height;
+       these rules style the tags CommonMark outputs. */
+    .post-body {
+        & > * {
+            @apply mb-8;
+        }
+
+        & > :last-child {
+            @apply mb-0;
+        }
+
+        & h1,
+        & h2,
+        & h3,
+        & h4,
+        & h5,
+        & h6 {
+            @apply font-normal text-xlight-purple tracking-wider leading-snug mt-12 mb-4;
+        }
+
+        & > :first-child {
+            @apply mt-0;
+        }
+
+        & h1,
+        & h2 {
+            @apply text-2xl;
+        }
+
+        & h3 {
+            @apply text-xl;
+        }
+
+        & h4,
+        & h5,
+        & h6 {
+            @apply text-lg uppercase;
+        }
+
+        & strong {
+            @apply font-semibold text-white;
+        }
+
+        & a {
+            @apply text-xlight-purple underline underline-offset-4 hover:text-light-purple transition-colors;
+        }
+
+        & ul {
+            @apply list-disc pl-6;
+        }
+
+        & ol {
+            @apply list-decimal pl-6;
+        }
+
+        & li {
+            @apply mb-2;
+        }
+
+        & li > ul,
+        & li > ol {
+            @apply mt-2 mb-0;
+        }
+
+        & li::marker {
+            @apply text-light-purple;
+        }
+
+        & blockquote {
+            @apply border-l-4 border-light-purple pl-5 italic text-gray-300;
+        }
+
+        & blockquote > :last-child {
+            @apply mb-0;
+        }
+
+        & code {
+            @apply font-mono text-base bg-dark-purple/50 text-xlight-purple rounded px-1.5 py-0.5;
+        }
+
+        & pre {
+            @apply bg-darkest-purple border border-dark-purple rounded-lg p-4 overflow-x-auto leading-normal tracking-normal;
+        }
+
+        /* Code inside a block: the pre already has the background */
+        & pre code {
+            @apply bg-transparent p-0 text-sm;
+        }
+
+        & hr {
+            @apply border-gray-800;
+        }
+
+        & img {
+            @apply max-w-full rounded-lg;
+        }
+    }
 }
 
 /*Dropdown menu*/

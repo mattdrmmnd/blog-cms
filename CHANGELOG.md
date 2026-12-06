@@ -4,6 +4,9 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+### Added
+- Posts are written in Markdown: headings, bold and italic text, links, lists, quotes and code. Typed HTML shows as text.
+
 ### Changed
 - The version number in the footer links to the changelog
 - The More link on the post list sits on the right
