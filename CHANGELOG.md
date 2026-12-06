@@ -4,6 +4,10 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+### Changed
+- Post list excerpts are shorter: at most 3 lines on desktop and 6 on phones
+- The share button on post pages highlights on hover and works with the keyboard
+
 ## [0.2.0] - 2026-12-06
 
 ### Added

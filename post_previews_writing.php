@@ -36,7 +36,7 @@ require __DIR__ . '/includes/head.php';
             </div>
 
             <p class="text-base mt-4 max-w-lg tracking-wider">
-              <?= htmlspecialchars(post_excerpt($post["body"], 185)) ?> 
+              <?= htmlspecialchars(post_excerpt($post["body"], 175)) ?> 
             </p>
             <a href="<?= BASE_URL ?>post_writing.php?id=<?= $post["id"] ?>" aria-label="More: <?= htmlspecialchars($post["title"]) ?>" class="text-xlight-purple hover:text-white mt-5 self-end tracking-wider">More</a>
           </div>

@@ -72,7 +72,9 @@ require __DIR__ . '/includes/head.php';
     <section class="flex flex-col max-w-2xl mx-auto mt-3 pb-27 px-12">
       <div class="flex flex-row gap-2 items-center pb-12 tracking-wider">
         <p>Share:</p>
-        <img src="<?= BASE_URL ?>public/images/share_icon.svg" class="h-6 pt-1 cursor-pointer" id="share-icon" />
+        <button type="button" id="share-icon" aria-label="Share this post" class="flex pt-1 cursor-pointer rounded-sm transition hover:filter-[brightness(0)_saturate(100%)_invert(100%)_sepia(58%)_saturate(2717%)_hue-rotate(211deg)_brightness(105%)_contrast(107%)]">
+          <img src="<?= BASE_URL ?>public/images/share_icon.svg" alt="" class="h-6" />
+        </button>
       </div>
 
       <!--Toast Message--> 
