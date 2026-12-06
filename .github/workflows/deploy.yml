@@ -47,6 +47,9 @@ jobs:
       - name: Build CSS and JS
         run: npm run build
 
+      - name: Install PHP packages
+        run: composer install --no-dev --optimize-autoloader --no-interaction
+
       # Copy only the files the live site needs into deploy/.
       # Same list as the v0.1.0 zip: no src/, node_modules/, docs or configs.
       - name: Stage the site files
@@ -55,6 +58,7 @@ jobs:
           cp index.php post_previews_reading.php post_previews_writing.php post_writing.php deploy/
           cp -r admin includes public build deploy/
           rm deploy/admin/request_access.php
+          cp -r vendor deploy/
 
       # The repo's includes/version.php says 'dev'. The deployed copy gets the
       # tag name (e.g. v0.1.2), so the footer always shows the live version.
