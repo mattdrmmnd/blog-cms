@@ -4,6 +4,8 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-07
+
 ### Changed
 - Post list excerpts are shorter: at most 3 lines on desktop and 6 on phones
 - The share button on post pages highlights on hover, works with the keyboard, and sits on the right, where it's easier to reach on phones
@@ -60,7 +62,8 @@ First public release at [matt-the.dev](https://matt-the.dev/). Earlier developme
 - Passwords hashed with `password_hash()`, hardened session cookies, and login attempt limiting
 - Uploaded images are checked by their real file type and size and saved under random names
 
-[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.0...v0.1.1
