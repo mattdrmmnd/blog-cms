@@ -52,7 +52,7 @@ require __DIR__ . '/includes/head.php';
         </div>
 
         <?php if ($post["featured_image"]): ?>
-          <img src="<?= BASE_URL ?>public/uploads/blog/<?= htmlspecialchars($post["featured_image"]) ?>" alt="<?= htmlspecialchars($post["featured_image_alt"] ?? '') ?>" class="rounded-lg"/>
+          <img src="<?= BASE_URL ?>public/uploads/blog/<?= htmlspecialchars($post["featured_image"]) ?>" alt="<?= htmlspecialchars($post["featured_image_alt"] ?? '') ?>" class="rounded-lg mx-auto"/>
 
           <?php if ($post["featured_image_caption"]): ?>
             <p class="text-sm text-gray-400 mt-1 text-center">

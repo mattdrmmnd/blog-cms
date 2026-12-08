@@ -4,6 +4,11 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-07
+
+### Fixed
+- The featured image on post pages is centered again
+
 ## [0.2.1] - 2026-12-07
 
 ### Changed
@@ -62,7 +67,8 @@ First public release at [matt-the.dev](https://matt-the.dev/). Earlier developme
 - Passwords hashed with `password_hash()`, hardened session cookies, and login attempt limiting
 - Uploaded images are checked by their real file type and size and saved under random names
 
-[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/mattdrmmnd/blog-cms/compare/v0.1.1...v0.1.2
