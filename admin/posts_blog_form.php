@@ -189,12 +189,12 @@ require __DIR__ . '/../includes/head.php';
 
         <?php require __DIR__ . '/../includes/admin_header.php'; ?>
 
-        <!-- Sidebar & Form -->
+        <?php // Sidebar & Form ?>
         <div class="flex flex-col sm:flex-row flex-1 max-w-5xl mx-auto w-full px-5 gap-6 pb-10">
 
             <?php require __DIR__ . '/../includes/admin_sidebar.php'; ?>
 
-            <!-- Main content -->
+            <?php // Main content ?>
             <main class="flex-1 min-w-0 mt-5">
 
                 <div class="flex items-center justify-between mb-5">
@@ -206,7 +206,7 @@ require __DIR__ . '/../includes/head.php';
 
                 
 
-                <!-- Form -->
+                <?php // Form ?>
                 <section class="flex flex-col gap-3 bg-black/50 rounded-2xl p-7 overflow-x-auto">
 
                     <form action="<?= htmlspecialchars($formAction) ?>" method="post" data-keep-alive="Your session has expired. Copy your post before saving." enctype="multipart/form-data" class="flex flex-col gap-3 tracking-wider">
@@ -236,11 +236,11 @@ require __DIR__ . '/../includes/head.php';
                             <button name="status" value="draft" class="ml-auto text-white hover:text-xlight-purple tracking-wider cursor-pointer"><?= $isPublished ? 'Unpublish' : 'Save draft' ?></button>  
                         </div> 
 
-                        <!-- Title Field -->
+                        <?php // Title Field ?>
                         <label for="title" class="font-medium text-gray-300">Title:</label>
                         <input type="text" id="title" name="title" placeholder="Enter article title..." value="<?= htmlspecialchars($title) ?>" class="w-full max-w-120 border border-amber-50 bg-white text-gray-500 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple">  
                         
-                        <!-- Current Image (edit only) -->
+                        <?php // Current Image (edit only) ?>
                         <?php if ($currentImage): ?>
 
                             <p class="font-medium text-gray-300 mt-2">Current image:</p>
@@ -260,21 +260,21 @@ require __DIR__ . '/../includes/head.php';
 
                         <?php endif; ?>
 
-                        <!-- Image Upload Field -->
+                        <?php // Image Upload Field ?>
                         <label for="image-upload" class="font-medium text-gray-300 mt-2">Choose a featured image:</label>
 
                         <input type="file" id="image-upload" name="featured_image" accept="image/png, image/jpeg, image/webp"
                                 class="self-start text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-sm file:border-0 file:text-sm file:font-semibold file:bg-gray-600 file:text-white file:hover:bg-gray-500 file:cursor-pointer file:transition-colors">
 
-                        <!-- Image Alt Text Field -->
+                        <?php // Image Alt Text Field ?>
                         <label for="featured-image-alt" class="font-medium text-gray-300 mt-2">Image alt text:</label>
                         <input type="text" id="featured-image-alt" name="featured_image_alt" maxlength="255" placeholder="Describe the image for screen readers..." value="<?= htmlspecialchars($imageAlt) ?>" class="w-full max-w-120 border border-amber-50 bg-white text-gray-500 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple">
 
-                        <!-- Image Caption Field -->
+                        <?php // Image Caption Field ?>
                         <label for="featured-image-caption" class="font-medium text-gray-300 mt-2">Image caption (optional):</label>
                         <input type="text" id="featured-image-caption" name="featured_image_caption" maxlength="255" placeholder="Shown below the image..." value="<?= htmlspecialchars($imageCaption) ?>" class="w-full max-w-120 border border-amber-50 bg-white text-gray-500 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple">
 
-                        <!-- Blog Body Text Field -->
+                        <?php // Blog Body Text Field ?>
                         <label for="body" class="font-medium text-gray-300 mt-2">Body Content:</label>
                         <textarea id="body" name="body" rows="10" placeholder="Write your blog post content here..." 
                                     class="border border-amber-50 bg-white text-gray-500 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple resize-y w-full"><?= htmlspecialchars($body) ?></textarea>       

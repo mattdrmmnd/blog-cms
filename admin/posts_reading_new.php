@@ -12,12 +12,12 @@ require __DIR__ . '/../includes/head.php';
 
         <?php require __DIR__ . '/../includes/admin_header.php'; ?>
 
-        <!-- Sidebar & Form -->
+        <?php // Sidebar & Form ?>
         <div class="flex flex-col sm:flex-row flex-1 max-w-5xl mx-auto w-full px-5 gap-6 pb-10">
 
             <?php require __DIR__ . '/../includes/admin_sidebar.php'; ?>
 
-            <!-- Main content -->
+            <?php // Main content ?>
             <main class="flex-1 min-w-0 mt-5">
 
                 <div class="flex items-center justify-between mb-5">
@@ -29,11 +29,11 @@ require __DIR__ . '/../includes/head.php';
 
             
 
-                    <!-- Form -->
+                    <?php // Form ?>
                     <section class="flex flex-col gap-3 bg-black/50 rounded-2xl p-7 overflow-x-auto">
                         <form action="<?= BASE_URL ?>admin/posts_reading_new.php" method="post" class="flex flex-col gap-2 tracking-wider">
 
-                            <!-- Title Field -->
+                            <?php // Title Field ?>
                             <label for="title" class="font-medium text-gray-300">Title:</label>
                             <input type="text" id="title" name="title" placeholder="Enter article title..." class="w-120 border border-amber-50 bg-white text-gray-500 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple">  
 
@@ -98,7 +98,7 @@ require __DIR__ . '/../includes/head.php';
                                     </div>
                             </details>
 
-                            <!-- Excerpt Text Field -->
+                            <?php // Excerpt Text Field ?>
                             <label for="excerpt" class="font-medium text-gray-300 mt-2">
                                 Excerpt Content:
                             </label>
@@ -106,7 +106,7 @@ require __DIR__ . '/../includes/head.php';
                             placeholder="Write your excerpt content here..." 
                                         class="border border-amber-50 bg-white text-gray-700 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple resize-y w-full"></textarea>
 
-                            <!-- Blog Body Text Field -->
+                            <?php // Blog Body Text Field ?>
                             <label for="body" class="font-medium text-gray-300 mt-2">
                                 Body Content:
                             </label>

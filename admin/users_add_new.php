@@ -12,12 +12,12 @@ require __DIR__ . '/../includes/head.php';
 
         <?php require __DIR__ . '/../includes/admin_header.php'; ?>
 
-        <!-- Sidebar & Form -->
+        <?php // Sidebar & Form ?>
         <div class="flex flex-col sm:flex-row flex-1 max-w-5xl mx-auto w-full px-5 gap-6 pb-10">
 
             <?php require __DIR__ . '/../includes/admin_sidebar.php'; ?>
 
-            <!-- Main content -->
+            <?php // Main content ?>
             <main class="flex-1 min-w-0 mt-5">
 
                 <div class="flex items-center justify-between mb-5">
@@ -29,31 +29,31 @@ require __DIR__ . '/../includes/head.php';
 
             
 
-                    <!-- Form -->
+                    <?php // Form ?>
                     <section class="flex flex-col gap-3 bg-black/50 rounded-2xl p-7 overflow-x-auto">
                        
 
                             <form action="<?= BASE_URL ?>admin/users_add_new.php" method="post" enctype="multipart/form-data" class="flex flex-col gap-3 tracking-wider">
-                                <!-- Username Field -->
+                                <?php // Username Field ?>
                                 <label for="username" class="font-medium text-gray-300">Username:</label>
                                 <input type="text" id="username" name="username" placeholder="Enter username..." autocomplete="username" class="w-full max-w-120 border border-amber-50 bg-white text-gray-500 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple">
 
-                                <!-- Display Name Field -->
+                                <?php // Display Name Field ?>
                                 <label for="display_name" class="font-medium text-gray-300 mt-5">Display name:</label>
                                 <input type="text" id="display_name" name="display_name" placeholder="Enter display name..." class="w-full max-w-120 border border-amber-50 bg-white text-gray-500 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple">
 
-                                <!-- Email Field -->
+                                <?php // Email Field ?>
                                 <label for="email" class="font-medium text-gray-300 mt-5">Email:</label>
                                 <input type="email" id="email" name="email" placeholder="Enter email..." autocomplete="email" class="w-full max-w-120 border border-amber-50 bg-white text-gray-500 p-2 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple">
 
-                                <!-- Password Field -->
+                                <?php // Password Field ?>
                                 <label for="password" class="font-medium text-gray-300 mt-5">Password:</label>
                                 <div class="relative w-full max-w-120">
                                     <input type="password" id="password" name="password" placeholder="Enter password..." autocomplete="new-password" required minlength="12" class="w-full border border-amber-50 bg-white text-gray-500 p-2 pr-16 rounded-sm focus:outline-none focus:ring-1 focus:ring-xlight-purple [&::-ms-reveal]:hidden">
                                     <button type="button" data-password-toggle aria-controls="password" aria-label="Show password" class="absolute right-2 top-1/2 -translate-y-1/2 px-2 py-1 text-sm font-semibold text-dark-purple hover:text-light-purple transition-colors cursor-pointer">Show</button>
                                 </div>
 
-                                <!-- Avatar Upload Field -->
+                                <?php // Avatar Upload Field ?>
                                 <label for="avatar" class="font-medium text-gray-300 mt-2">Choose an avatar:</label>
 
                                 <input type="file" id="avatar" name="avatar" accept="image/png, image/jpeg, image/webp"

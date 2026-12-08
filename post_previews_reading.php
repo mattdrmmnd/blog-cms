@@ -6,13 +6,13 @@ $bodyClass = 'flex flex-col min-h-screen font-instrument text-white';
 require __DIR__ . '/includes/head.php';
 ?>
 
-    <!--Footer - flex-1 used in conjuction with body flex to push content downward-->
-    <!--footer must be under this div-->
+    <?php // Footer - flex-1 used in conjunction with body flex to push content downward ?>
+    <?php // footer must be under this div ?>
     <div class="flex-1">
 
     <?php require __DIR__ . '/includes/header.php'; ?>
       
-      <section class="flex flex-col max-w-2xl mx-auto mt-3 px-12 sm:px-5">
+      <section class="flex flex-col max-w-4xl mx-auto mt-3 px-5">
 
         <h1 class="sr-only">What I'm reading</h1>
            

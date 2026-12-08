@@ -36,7 +36,7 @@ if (isset($_COOKIE[session_name()])) //PHPSESSID
     <meta name="darkreader-lock">
     <meta name="color-scheme" content="dark">
 
-    <!--Social card (Open Graph) tags, set by post pages-->
+    <?php // Social card (Open Graph) tags, set by post pages ?>
     <?php if ($ogUrl !== ''): ?>
       <meta name="twitter:card" content="summary_large_image">
       <meta property="og:type" content="article">
@@ -53,10 +53,10 @@ if (isset($_COOKIE[session_name()])) //PHPSESSID
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-    <!--Material Symbols: add new icon names to icon_names, comma-separated and in alphabetical order-->
+    <?php // Material Symbols: add new icon names to icon_names, comma-separated and in alphabetical order ?>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=call_made,keep" />
 
-    <!--Built by Vite: npm run build or npm run watch-->
+    <?php // Built by Vite: npm run build or npm run watch ?>
     <link rel="stylesheet" href="<?= BASE_URL ?>build/main.css?v=<?= filemtime(__DIR__ . '/../build/main.css') ?>">
     <script type="module" src="<?= BASE_URL ?>build/main.js"></script>
 

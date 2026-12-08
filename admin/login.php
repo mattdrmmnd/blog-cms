@@ -18,12 +18,12 @@ if (isset($_SESSION["user_id"])) {
 require __DIR__ . '/../includes/head.php';
 ?>
 
-     <!--To Top Gradient for background-->
+     <?php // To Top Gradient for background ?>
     <div class="fixed inset-0 top-[30vh] bg-linear-to-t from-[#0C0C0C] from-50% to-transparent to-100%"></div>
 
 
-    <!--Footer - flex-1 used in conjuction with body flex to push content downward-->
-    <!--footer must be under this div-->
+    <?php // Footer - flex-1 used in conjunction with body flex to push content downward ?>
+    <?php // footer must be under this div ?>
     <div class="flex-1 relative z-10">
 
         <?php require __DIR__ . '/../includes/auth_header.php'; ?>

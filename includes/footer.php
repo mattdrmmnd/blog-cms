@@ -1,7 +1,7 @@
 <?php require_once __DIR__ . '/version.php'; ?>
     <footer class="relative z-10 w-full min-h-55 footer:h-35 p-6 bg-darkest-purple bg-linear-to-b from-darkest-purple from-97% to-xlight-purple to-97%">
 
-      <div class="flex flex-col space-y-6 footer:space-y-1 footer:grid footer:grid-cols-[1fr_auto_1fr] max-w-3xl mx-auto justify-center items-center tracking-wider">
+      <div class="flex flex-col space-y-6 footer:space-y-1 footer:grid footer:grid-cols-[1fr_auto_1fr] max-w-4xl mx-auto justify-center items-center tracking-wider">
 
         <div class="flex flex-row gap-6 items-center">
           <a href="mailto:matt@optmzd.net" rel="noopener noreferrer" class="transition-colors hover:text-orange-200 text-xs" aria-label="Send an email to Matt.">

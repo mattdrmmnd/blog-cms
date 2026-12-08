@@ -21,7 +21,7 @@ require __DIR__ . '/../includes/head.php';
 
             <?php require __DIR__ . '/../includes/admin_sidebar.php'; ?>
 
-            <!-- Main content -->
+            <?php // Main content ?>
             <main class="flex-1 min-w-0 mt-5">
 
                 <section class="flex items-center justify-between mb-5">

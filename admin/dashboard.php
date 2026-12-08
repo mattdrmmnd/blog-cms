@@ -9,8 +9,8 @@ require_once __DIR__ . '/../includes/auth.inc.php';
 require __DIR__ . '/../includes/head.php';
 ?>
 
-    <!--Footer - flex-1 used in conjuction with body flex to push content downward-->
-    <!--footer must be under this div-->
+    <?php // Footer - flex-1 used in conjunction with body flex to push content downward ?>
+    <?php // footer must be under this div ?>
     <div class="flex-1 relative z-10 flex flex-col">
 
         <?php require __DIR__ . '/../includes/admin_header.php'; ?>
@@ -19,7 +19,7 @@ require __DIR__ . '/../includes/head.php';
 
             <?php require __DIR__ . '/../includes/admin_sidebar.php'; ?>
 
-            <!-- Main content -->
+            <?php // Main content ?>
             <main class="flex-1 min-w-0 mt-5">
 
                 <div>

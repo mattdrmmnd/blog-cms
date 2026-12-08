@@ -12,12 +12,12 @@ require __DIR__ . '/../includes/head.php';
 
         <?php require __DIR__ . '/../includes/admin_header.php'; ?>
 
-        <!-- Sidebar & Form -->
+        <?php // Sidebar & Form ?>
         <div class="flex flex-col sm:flex-row flex-1 max-w-5xl mx-auto w-full px-5 gap-6 pb-10">
 
             <?php require __DIR__ . '/../includes/admin_sidebar.php'; ?>
 
-            <!-- Main content -->
+            <?php // Main content ?>
             <main class="flex-1 min-w-0 mt-5">
 
                 <div class="flex items-center justify-between mb-5">
@@ -29,10 +29,10 @@ require __DIR__ . '/../includes/head.php';
 
             
 
-                    <!-- Form -->
+                    <?php // Form ?>
                     <section class="flex flex-col gap-3 bg-black/50 rounded-2xl p-7 overflow-x-auto">
 
-                        <!-- Search form -->
+                        <?php // Search form ?>
                         <form action="<?= BASE_URL ?>admin/featured_posts.php" method="get" role="search" class="flex flex-col gap-3 tracking-wider">
                             <label for="search" class="font-medium text-gray-300 tracking-wider">Search posts:</label>
                             <div class="flex flex-col sm:flex-row gap-2">
@@ -43,10 +43,10 @@ require __DIR__ . '/../includes/head.php';
 
     
 
-                        <!-- Featured post form: search results + slots -->
+                        <?php // Featured post form: search results + slots ?>
                         <form action="<?= BASE_URL ?>admin/featured_posts.php" method="post" class="flex flex-col gap-3 tracking-wider">
 
-                        <!-- Search Results -->
+                        <?php // Search Results ?>
                             <fieldset class="mt-8">
                                 <legend class="tracking-wider">Search results:</legend>
                                 <label class="flex flex-row items-center mt-4 gap-2 text-sm tracking-wider cursor-pointer">
@@ -54,7 +54,7 @@ require __DIR__ . '/../includes/head.php';
                                     Let's talk about code!<span class="text-xlight-purple"> Sept 19, 2026</span>
                                 </label>
 
-                                <!-- next result: same name, different value -->
+                                <?php // next result: same name, different value ?>
 
                                 <label class="flex flex-row items-center mt-4 gap-2 text-sm tracking-wider cursor-pointer">
                                     <input type="radio" name="post_id" value="14" class="h-5 w-5 shrink-0 appearance-none rounded-full border border-white bg-white bg-center bg-no-repeat bg-contain checked:bg-light-purple cursor-pointer checked:border-0 checked:bg-check focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-xlight-purple">
@@ -65,7 +65,7 @@ require __DIR__ . '/../includes/head.php';
 
                         
 
-                        <!-- Slots -->
+                        <?php // Slots ?>
                         <fieldset class="mt-8">
                             <legend>Make a selection:</legend>
 

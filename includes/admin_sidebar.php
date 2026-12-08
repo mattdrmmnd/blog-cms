@@ -16,7 +16,7 @@ $navLink = function (string $page) use ($activePage): string {
     return $href . ' class="block p-2 rounded-sm hover:bg-light-purple/40 transition-colors whitespace-nowrap"';
 };
 ?>
-            <!-- Sidebar -->
+            <?php // Sidebar ?>
             <aside aria-label="Admin navigation" class="sm:w-48 shrink-0 mt-5 bg-black/50 rounded-2xl p-4 h-fit">
                 <nav>
                     <ul class="flex flex-row sm:flex-col gap-2 tracking-wider text-sm overflow-x-auto sm:overflow-visible">

@@ -13,17 +13,17 @@ $recentPosts = get_recent_posts($pdo);
 require __DIR__ . '/includes/head.php';
 ?>
 
-     <!--To Top Gradient for background-->
+     <?php // To Top Gradient for background ?>
     <div class="fixed inset-0 top-[30vh] bg-linear-to-t from-[#0C0C0C] from-50% to-transparent to-100%"></div>
 
-    <!--Footer - flex-1 used in conjunction with body flex to push content downward-->
-    <!--footer must be under this div-->
+    <?php // Footer - flex-1 used in conjunction with body flex to push content downward ?>
+    <?php // footer must be under this div ?>
     <div class="flex-1 relative z-10">
 
     <?php require __DIR__ . '/includes/header.php'; ?>
 
-    <section class="max-w-3xl mx-auto mt-3 px-5 py-3">
-      <div class="w-full max-w-[725px] min-h-full bg-black/50 rounded-xl p-6 text-center">
+    <section class="max-w-4xl mx-auto mt-3 px-5 py-3">
+      <div class="w-full max-w-[725px] mx-auto min-h-full bg-black/50 rounded-xl p-6 text-center">
 
         <h1 class="font-semibold text-3xl sm:text-4xl tracking-wider">Matt Drummond</h1>
         <p class="mt-5 font-normal text-lg sm:text-2xl tracking-wider"><span class="text-xlight-purple">Full-Stack</span> Web Developer</p>
@@ -52,7 +52,7 @@ require __DIR__ . '/includes/head.php';
       </div>
     </section>
 
-    <section class="max-w-3xl mx-auto mt-12 px-7 sm:px-5">
+    <section class="max-w-4xl mx-auto mt-12 px-5">
       <div class="flex flex-col bg-black/50 rounded-xl p-7 sm:p-12">
         <h2 class="mx-auto sm:mx-0 font-semibold text-base text-white tracking-wider">GitHub Activity:</h2>
         <div class="mt-5 pb-6 overflow-x-auto border-b-[0.25px] border-solid border-gray-800" dir="rtl" role="region" aria-label="GitHub contribution graph">
@@ -67,7 +67,7 @@ require __DIR__ . '/includes/head.php';
     </section>
 
     <?php if ($recentPosts): ?>
-      <section class="flex flex-col max-w-3xl mx-auto mt-12 px-7 sm:px-5">
+      <section class="flex flex-col max-w-4xl mx-auto mt-12 px-5">
         
         <div class="px-12 sm:px-8 py-12 bg-black/50 rounded-xl">
           <h2 class="font-normal text-xl text-center text-white tracking-wider">Recent Posts:</h2>
@@ -110,8 +110,8 @@ require __DIR__ . '/includes/head.php';
     <?php endif; ?>
 
 
-    <section class="flex flex-col max-w-3xl mx-auto mt-8 px-7 sm:px-5">
-            <div class="flex flex-col mt-4 m-auto pb-5 w-full max-w-[725px] min-h-full bg-black/50 rounded-xl p-6 sm:pl-25">
+    <section class="flex flex-col max-w-4xl mx-auto mt-8 px-5">
+            <div class="flex flex-col mt-4 m-auto pb-5 w-full min-h-full bg-black/50 rounded-xl p-6 sm:pl-25">
 
                 <div class="flex flex-col sm:flex-row items-center gap-4 mt-7">
                   
@@ -124,12 +124,12 @@ require __DIR__ . '/includes/head.php';
                   
                 </div> 
                 
-                <div class="flex flex-col mt-7 pb-8 max-w-lg text-lg tracking-wider leading-10">
+                <div class="flex flex-col mt-7 pb-8 text-lg tracking-wider leading-10 text-pretty">
                   <p class="pb-8">Full-Stack Web Developer and owner of OPTMZD. I build secure, database-driven web applications, from the database to the front end.</p>
-                  <p class="pb-8">I designed and built this blog CMS from scratch in raw PHP and MySQL, with an authenticated admin panel and a public front end. Next, I'm rebuilding the OPTMZD company site in the TALL stack, followed by a SaaS MVP app, planned for spring.</p>
+                  <p class="pb-8">I designed and built this blog CMS from scratch in raw PHP and MySQL, with an authenticated admin panel and a public front end. Next, I'm rebuilding the OPTMZD company site in the TALL stack, followed by a SaaS MVP app, planned for spring. I'll write about both here as they come together.</p>
                   
 
-                <div class="w-full max-w-lg min-h-full border-l-[0.25px] border-solid border-orange-200 ps-4">
+                <div class="w-full max-w-xl min-h-full border-l-[0.25px] border-solid border-orange-200 ps-4">
                   <h2 class="font-normal text-xl tracking-wider pb-3 text-orange-200">Experience:</h2>
 
                   <div class="pb-5">
@@ -151,7 +151,7 @@ require __DIR__ . '/includes/head.php';
             </div>
     </section>
 
-    <section class="flex flex-col max-w-3xl mx-auto mb-12 px-7 sm:px-5">
+    <section class="flex flex-col max-w-4xl mx-auto mb-12 px-5">
 
             <div class="flex flex-col p-7 pt-12 pb-12 sm:pl-15 mt-12 bg-black/50 rounded-xl ">
               <div class="mx-auto sm:mx-0">

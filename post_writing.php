@@ -34,14 +34,14 @@ require __DIR__ . '/includes/head.php';
 
 ?>
 
-    <!--Footer - flex-1 used in conjuction with body flex to push content downward-->
-    <!--footer must be under this div-->
+    <?php // Footer - flex-1 used in conjunction with body flex to push content downward ?>
+    <?php // footer must be under this div ?>
     <div class="flex-1">
 
     <?php require __DIR__ . '/includes/header.php'; ?>
       
-    <section class="flex flex-col max-w-2xl mx-auto mt-3 px-12 sm:px-5">
-      <div class="flex flex-col mt-4 m-auto pb-17">
+    <section class="flex flex-col max-w-4xl mx-auto mt-3 px-5">
+      <div class="mt-4 pb-17">
 
         <div>
           <h1 class="font-normal text-2xl sm:text-large text-xlight-purple tracking-wider">
@@ -62,22 +62,25 @@ require __DIR__ . '/includes/head.php';
           
         <?php endif; ?>
 
-        <div class="post-body text-xl mt-4 max-w-2xl tracking-wider leading-10">
+        <div class="post-body max-w-3xl text-xl mt-4 tracking-wider leading-10">
           <?php // No need for htmlspecialchars because the library does the escaping ?>
           <?= post_markdown($post["body"]) ?>
         </div>
       </div>
     </section>
 
-    <section class="flex flex-col max-w-2xl mx-auto mt-3 pb-27 px-12">
-      <div class="flex flex-row gap-2 items-center pb-12 tracking-wider">
-        <p>Share:</p>
+    <?php // Share Button ?>
+    <section class="flex flex-col max-w-4xl mx-auto mt-3 pb-27 px-5">
+
+      
+      <div class="flex flex-row justify-end gap-2 items-center py-12 border-t-[0.25px] border-solid border-gray-800 tracking-wider">
+        <p class="flex self-end">Share:</p>
         <button type="button" id="share-icon" aria-label="Share this post" class="flex pt-1 cursor-pointer rounded-sm transition hover:filter-[brightness(0)_saturate(100%)_invert(100%)_sepia(58%)_saturate(2717%)_hue-rotate(211deg)_brightness(105%)_contrast(107%)]">
           <img src="<?= BASE_URL ?>public/images/share_icon.svg" alt="" class="h-6" />
         </button>
       </div>
 
-      <!--Toast Message--> 
+      <?php // Toast Message ?> 
       <div id="share-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-orange-200 text-darkest-purple px-4 py-2 rounded-md opacity-0 pointer-events-none transition-opacity duration-300">
       </div>
 

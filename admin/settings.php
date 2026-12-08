@@ -12,17 +12,17 @@ require __DIR__ . '/../includes/head.php';
 
         <?php require __DIR__ . '/../includes/admin_header.php'; ?>
 
-        <!-- Sidebar & Settings -->
+        <?php // Sidebar & Settings ?>
         <div class="flex flex-col sm:flex-row flex-1 max-w-5xl mx-auto w-full px-5 gap-6 pb-10">
 
             <?php require __DIR__ . '/../includes/admin_sidebar.php'; ?>
 
-            <!-- Main content -->
+            <?php // Main content ?>
             <main class="flex-1 min-w-0 mt-5 flex flex-col gap-6">
 
                 <h1 class="font-bold text-lg tracking-wider">Settings</h1>
 
-                <!-- Site info -->
+                <?php // Site info ?>
                 <section aria-labelledby="site-heading" class="flex flex-col gap-3 bg-black/50 rounded-2xl p-7 overflow-x-auto">
                     <h2 id="site-heading" class="font-bold tracking-wider text-orange-200">Site info</h2>
 
@@ -45,7 +45,7 @@ require __DIR__ . '/../includes/head.php';
                     </form>
                 </section>
 
-                <!-- Account -->
+                <?php // Account ?>
                 <section aria-labelledby="account-heading" class="flex flex-col gap-3 bg-black/50 rounded-2xl p-7 overflow-x-auto">
                     <h2 id="account-heading" class="font-bold tracking-wider text-orange-200">Your account</h2>
 
@@ -71,7 +71,7 @@ require __DIR__ . '/../includes/head.php';
                     </form>
                 </section>
 
-                <!-- Post defaults -->
+                <?php // Post defaults ?>
                 <section aria-labelledby="posts-heading" class="flex flex-col gap-3 bg-black/50 rounded-2xl p-7 overflow-x-auto">
                     <h2 id="posts-heading" class="font-bold tracking-wider text-orange-200">Post defaults</h2>
 
