@@ -12,7 +12,7 @@ require __DIR__ . '/includes/head.php';
 
     <?php require __DIR__ . '/includes/header.php'; ?>
       
-      <section class="flex flex-col max-w-4xl mx-auto mt-3 px-5">
+      <section class="flex flex-col max-w-4xl mx-auto mt-10 px-5">
 
         <h1 class="sr-only">What I'm reading</h1>
            

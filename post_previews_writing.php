@@ -28,7 +28,7 @@ require __DIR__ . '/includes/head.php';
         <section class="flex flex-col max-w-4xl mx-auto px-5">
           <div class="flex flex-col pt-10 pb-10 border-b-[0.25px] border-solid border-gray-800 [section:last-of-type_&]:border-b-0">
 
-            <div class="">
+            <div class="[section:first-of-type_&]:mt-4">
               <h2 class="font-normal text-xl text-xlight-purple hover:text-white tracking-wider">
                 <a href="<?= BASE_URL ?>post_writing.php?id=<?= $post["id"] ?>"><?= htmlspecialchars($post["title"]) ?></a>
               </h2>
