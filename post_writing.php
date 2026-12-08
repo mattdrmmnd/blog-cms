@@ -62,7 +62,7 @@ require __DIR__ . '/includes/head.php';
           
         <?php endif; ?>
 
-        <div class="post-body max-w-3xl text-xl mt-4 tracking-wider leading-10">
+        <div class="post-body max-w-4xl text-xl mt-4 tracking-wider leading-10">
           <?php // No need for htmlspecialchars because the library does the escaping ?>
           <?= post_markdown($post["body"]) ?>
         </div>
