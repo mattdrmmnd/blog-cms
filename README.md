@@ -10,12 +10,16 @@ Built with help from Claude Code, which I used for explanations, planning and co
 
 &nbsp;
 
-**Stack:** Vite, Tailwind CSS v4, TypeScript, Figma. Backend: PHP (PDO), MySQL and Composer (in progress). Deploys: GitHub Actions.
-
 **Live at [matt-the.dev](https://matt-the.dev/).** What changed in each release is in the [changelog](CHANGELOG.md).
 
+### Stack
+- **Frontend:** Vite, Tailwind CSS v4, TypeScript
+- **Backend:** PHP 8.5 (PDO), MySQL, Composer
+- **Deploys:** GitHub Actions (build, then rsync over SSH)
+- **Design:** Figma
+
 ### Features
-- **Public site:** home page with Recent Posts and one pinned post, post list, single post pages with featured images and "More posts", and a reading list page
+- **Public site:** home page with Recent Posts and one pinned post, post list, single post pages with featured images, a share button and "More posts", and a reading list page
 - **Social cards:** a shared post link shows its title, excerpt and featured image on X and other sites
 - **Post editor:** one form for new and existing posts, with drafts, publish, update and unpublish, and a session keep-alive while typing
 - **Markdown:** post bodies are written in Markdown and converted with `league/commonmark` in safe mode, so typed HTML shows as text and `javascript:` links are removed; excerpts and meta descriptions are plain text
