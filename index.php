@@ -123,7 +123,7 @@ require __DIR__ . '/includes/head.php';
         
 
       <div class="w-full max-w-xl min-h-full border-l-[0.25px] border-solid border-orange-200 ps-4">
-        <h2 class="font-normal text-xl tracking-wider pb-3 text-orange-200">Experience:</h2>
+        <h2 class="font-normal text-xl tracking-wider pb-3">Experience:</h2>
 
         <div class="pb-5">
           <p class="text-base sm:text-lg tracking-wider leading-10"><b>Full-Stack Web Developer, <br class="sm:hidden"><a href="https://optmzd.net" class="text-xlight-purple hover:text-white" target="_blank" rel="noopener noreferrer">OPTMZD</a> (Owner)</b></p>
@@ -147,49 +147,18 @@ require __DIR__ . '/includes/head.php';
   <section class="flex flex-col max-w-4xl mx-auto mb-12 px-5">
 
     <div class="flex flex-col p-7 pt-12 pb-12 sm:pl-15 mt-12 bg-black/50 rounded-xl ">
-      <div class="mx-auto sm:mx-0">
-        <h2 class="font-normal text-white text-xl tracking-wider pb-5 sm:pb-0">
+      <div class="mx-auto sm:mx-0 px-5">
+        <h2 class="font-normal text-white text-xl tracking-wider">
             Skills:
         </h2>
 
-
-        <div class="grid grid-cols-autofit gap-5 tracking-wider pt-3">
-          <div>
-            <h3 class="pb-2 underline">Front-End</h3>
-            <ul class="text-orange-100">
-              <li>CSS</li>
-              <li>HTML</li>
-              <li>JavaScript</li>
-              <li>Tailwind</li>
-              <li>TypeScript</li>
-            </ul>
-          </div>
-          
-          <div>
-            <h3 class="pb-2 underline">Server-Side</h3>
-            <ul class="text-orange-100">
-              <li>Apache / .htaccess</li>
-              <li>MySQL</li>
-              <li>PDO</li>
-              <li>PHP</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="pb-2 underline">Tools &amp; Design</h3>
-            <ul class="text-orange-100">
-              <li>Adobe CC Pro</li>
-              <li>cPanel / Bluehost</li>
-              <li>Figma</li>
-              <li>Git / GitHub</li>
-              <li>GitHub Actions (CI/CD)</li>
-              <li>Node.js</li>
-              <li>phpMyAdmin</li>
-              <li>Vite</li>
-              <li>XAMPP</li>
-            </ul>
-          </div>
-        </div>
+        <ul class="divide-y-[0.25px] divide-gray-800 leading-8 tracking-wider">
+          <li class="py-3"><b class="text-orange-200 pr-1">Frontend:</b> HTML, CSS, JavaScript, TypeScript, Tailwind CSS, Vite</li>
+          <li class="py-3"><b class="text-orange-200 pr-1">Backend:</b> Apache / .htaccess, PHP (PDO), MySQL, Composer</li>
+          <li class="py-3"><b class="text-orange-200 pr-1">Design:</b> Adobe CC Pro (Illustrator, InDesign, Photoshop, After Effects), Figma</li>
+          <li class="py-3"><b class="text-orange-200 pr-1">Tools:</b> Git / GitHub, GitHub Actions (CI/CD), cPanel, Node.js / npm, phpMyAdmin, XAMPP</li>
+        </ul>
+        
       </div>
     </div>
   </section>
