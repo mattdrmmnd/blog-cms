@@ -31,8 +31,9 @@ Built with help from Claude Code, which I used for explanations, planning and co
 
 ### Planned
 In this order:
-1. **v0.3.0:** reading posts (database table, admin form, public page)
-2. Pagination on the post list, once there are more than about 10 posts
+1. **v0.3.0:** a working Preview button in the post editor, which shows the post exactly as it will look on the site, without saving it
+2. **v0.4.0:** reading posts (database table, admin form, public page)
+3. Pagination on the post list, once there are more than about 10 posts
 
 After that, user management, access requests and site settings, released as they're finished on the way to v1.0.0. Also planned:
 - Categories and comments tables
