@@ -4,6 +4,11 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+## [0.2.6] - 2026-12-14
+
+### Changed
+- The home page's Visit Me links sit below the bio, at the same width
+
 ## [0.2.5] - 2026-12-12
 
 ### Changed
@@ -82,7 +87,8 @@ First public release at [matt-the.dev](https://matt-the.dev/). Earlier developme
 - Passwords hashed with `password_hash()`, hardened session cookies, and login attempt limiting
 - Uploaded images are checked by their real file type and size and saved under random names
 
-[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.5...HEAD
+[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.6...HEAD
+[0.2.6]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.2...v0.2.3

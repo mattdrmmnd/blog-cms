@@ -27,24 +27,9 @@ require __DIR__ . '/includes/head.php';
   <p class="mt-5 font-normal text-lg sm:text-2xl tracking-wider"><span class="text-xlight-purple">Full-Stack</span> Web Developer</p>
   <p class="mt-3 font-normal text-lg sm:text-xl tracking-wider">Building Secure, <span class="text-xlight-purple">Database-Driven</span> Web Applications</p>
   </div>
-
-  <div class="flex flex-col xmid:flex-row gap-8 xmid:gap-0 justify-between items-center px-16 py-10 min-h-full max-w-87 xmid:max-w-full bg-black/50 rounded-xl mt-12 mx-auto">
-  <h2 class="font-semibold text-xl text-center text-xlight-purple tracking-wider">Visit Me:</h2>
-
-  <a href="https://github.com/mattdrmmnd" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on GitHub">
-    <img src="<?= BASE_URL ?>public/images/github_logo.svg" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
-  </a>
-
-  <a href="https://x.com/itsmattdev" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on X">
-    <img src="<?= BASE_URL ?>public/images/x_logo.svg" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/mattdrummond" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on LinkedIn">
-    <img src="<?= BASE_URL ?>public/images/linkedin_logo.webp" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
-  </a>
-  </div>
   </section>
 
+  <?php // Github Activity ?>
   <section class="max-w-4xl mx-auto mt-12 px-5">
     <div class="flex flex-col bg-black/50 rounded-xl p-7 sm:p-12">
       <h2 class="mx-auto sm:mx-0 font-semibold text-base text-white tracking-wider">GitHub Activity:</h2>
@@ -59,6 +44,7 @@ require __DIR__ . '/includes/head.php';
     </div>
   </section>
 
+  <?php // Recent Posts ?>
   <?php if ($recentPosts): ?>
     <section class="flex flex-col max-w-4xl mx-auto mt-12 px-5">
       
@@ -102,7 +88,7 @@ require __DIR__ . '/includes/head.php';
     </section>
   <?php endif; ?>
 
-
+<?php // Bio ?>
   <section class="flex flex-col max-w-4xl mx-auto mt-8 px-5">
     <div class="flex flex-col mt-4 m-auto pb-5 w-full min-h-full bg-black/50 rounded-xl p-6 sm:pl-25">
 
@@ -144,6 +130,26 @@ require __DIR__ . '/includes/head.php';
     </div>
   </section>
 
+  <?php // Visit me ?>
+  <section class="max-w-4xl mx-auto mt-12 px-5">
+  <div class="flex flex-col xmid:flex-row gap-8 xmid:gap-0 justify-between items-center px-16 py-10 min-h-full max-w-87 xmid:max-w-full bg-black/50 rounded-xl mx-auto">
+    <h2 class="font-semibold text-xl text-center text-xlight-purple tracking-wider">Visit Me:</h2>
+
+    <a href="https://github.com/mattdrmmnd" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on GitHub">
+      <img src="<?= BASE_URL ?>public/images/github_logo.svg" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
+    </a>
+
+    <a href="https://x.com/itsmattdev" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on X">
+      <img src="<?= BASE_URL ?>public/images/x_logo.svg" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
+    </a>
+
+    <a href="https://www.linkedin.com/in/mattdrummond" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on LinkedIn">
+      <img src="<?= BASE_URL ?>public/images/linkedin_logo.webp" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
+    </a>
+  </div>
+  </section>
+
+  <?php // Skills ?>
   <section class="flex flex-col max-w-4xl mx-auto mb-12 px-5">
 
     <div class="flex flex-col p-7 pt-12 pb-12 sm:pl-15 mt-12 bg-black/50 rounded-xl ">
