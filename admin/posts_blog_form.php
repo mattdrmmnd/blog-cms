@@ -13,6 +13,7 @@ $imageAlt = '';
 $imageCaption = '';
 $errors = [];
 $formAction = BASE_URL . 'admin/posts_blog_form.php';
+$previewAction = BASE_URL . 'admin/posts_blog_preview.php';
 $isPublished = false;
 $post = null;
 $currentImage = null;
@@ -38,6 +39,7 @@ if ($isEdit) {
     $pageTitle = 'ADMIN - Edit Blog Post';
 
     $formAction .= '?id=' . $id;
+    $previewAction .= '?id=' . $id;
 
     $title = $post["title"];
     $body = $post["body"];
@@ -282,7 +284,8 @@ require __DIR__ . '/../includes/head.php';
                         
 
                         <div class="flex flex-row justify-center sm:justify-end items-center gap-5 mt-3">
-                            <button type="button" disabled class="text-white hover:text-xlight-purple tracking-wider cursor-pointer">Preview
+                            <button formaction="<?= htmlspecialchars($previewAction) ?>" formtarget="_blank" formnovalidate class="text-white hover:text-xlight-purple tracking-wider cursor-pointer">
+                                Preview
                             </button>  
                             
 
