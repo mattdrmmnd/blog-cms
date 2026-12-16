@@ -47,7 +47,6 @@ require __DIR__ . '/includes/head.php';
 
       
       <div class="flex flex-row justify-end gap-2 items-center py-12 border-t-[0.25px] border-solid border-gray-800 tracking-wider">
-        <p class="flex self-end">Share:</p>
         <button type="button" id="share-icon" aria-label="Share this post" class="flex pt-1 cursor-pointer rounded-sm transition hover:filter-[brightness(0)_saturate(100%)_invert(100%)_sepia(58%)_saturate(2717%)_hue-rotate(211deg)_brightness(105%)_contrast(107%)]">
           <img src="<?= BASE_URL ?>public/images/share_icon.svg" alt="" class="h-6" />
         </button>

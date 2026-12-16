@@ -7,6 +7,7 @@ All notable changes to the site are listed here, newest first. The format is bas
 ### Changed
 - The home page's Visit Me box is as wide as the bio on phones and tablets too, and its heading matches the other section headings
 - The GitHub Activity heading is centered on desktop
+- The share button on post pages is just the icon, without the "Share:" label
 
 ## [0.2.6] - 2026-12-14
 
