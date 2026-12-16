@@ -4,6 +4,10 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+### Changed
+- The home page's Visit Me box is as wide as the bio on phones and tablets too, and its heading matches the other section headings
+- The GitHub Activity heading is centered on desktop
+
 ## [0.2.6] - 2026-12-14
 
 ### Changed

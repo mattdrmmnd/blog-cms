@@ -21,6 +21,7 @@ require __DIR__ . '/includes/head.php';
 <div class="flex-1 relative z-10">
   <?php require __DIR__ . '/includes/header.php'; ?>
 
+  <?php // Hero ?>
   <section class="max-w-4xl mx-auto mt-3 px-5 py-3">
   <div class="w-full max-w-[725px] mx-auto min-h-full bg-black/50 rounded-xl p-6 text-center">
   <h1 class="font-semibold text-3xl sm:text-4xl tracking-wider">Matt Drummond</h1>
@@ -32,7 +33,7 @@ require __DIR__ . '/includes/head.php';
   <?php // Github Activity ?>
   <section class="max-w-4xl mx-auto mt-12 px-5">
     <div class="flex flex-col bg-black/50 rounded-xl p-7 sm:p-12">
-      <h2 class="mx-auto sm:mx-0 font-semibold text-base text-white tracking-wider">GitHub Activity:</h2>
+      <h2 class="mx-auto sm:mx-0 font-semibold text-base text-center text-white tracking-wider">GitHub Activity:</h2>
       <div class="mt-5 pb-6 overflow-x-auto border-b-[0.25px] border-solid border-gray-800" dir="rtl" role="region" aria-label="GitHub contribution graph">
         <a href="https://github.com/mattdrmmnd" target="_blank" rel="noopener noreferrer" class="block hover:opacity-80">
           <img src="https://ghchart.rshah.org/3E0058/mattdrmmnd" alt="Matt's GitHub contribution graph. Visit Matt on GitHub" class="min-w-[600px] w-full h-auto" />
@@ -88,7 +89,7 @@ require __DIR__ . '/includes/head.php';
     </section>
   <?php endif; ?>
 
-<?php // Bio ?>
+  <?php // Bio ?>
   <section class="flex flex-col max-w-4xl mx-auto mt-8 px-5">
     <div class="flex flex-col mt-4 m-auto pb-5 w-full min-h-full bg-black/50 rounded-xl p-6 sm:pl-25">
 
@@ -132,21 +133,21 @@ require __DIR__ . '/includes/head.php';
 
   <?php // Visit me ?>
   <section class="max-w-4xl mx-auto mt-12 px-5">
-  <div class="flex flex-col xmid:flex-row gap-8 xmid:gap-0 justify-between items-center px-16 py-10 min-h-full max-w-87 xmid:max-w-full bg-black/50 rounded-xl mx-auto">
-    <h2 class="font-semibold text-xl text-center text-xlight-purple tracking-wider">Visit Me:</h2>
+    <div class="flex flex-col xmid:flex-row gap-8 xmid:gap-0 justify-between items-center px-16 py-10 min-h-full w-full bg-black/50 rounded-xl">
+      <h2 class="font-normal text-xl text-center text-white tracking-wider">Visit me:</h2>
 
-    <a href="https://github.com/mattdrmmnd" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on GitHub">
-      <img src="<?= BASE_URL ?>public/images/github_logo.svg" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
-    </a>
+      <a href="https://github.com/mattdrmmnd" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on GitHub">
+        <img src="<?= BASE_URL ?>public/images/github_logo.svg" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
+      </a>
 
-    <a href="https://x.com/itsmattdev" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on X">
-      <img src="<?= BASE_URL ?>public/images/x_logo.svg" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
-    </a>
+      <a href="https://x.com/itsmattdev" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on X">
+        <img src="<?= BASE_URL ?>public/images/x_logo.svg" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
+      </a>
 
-    <a href="https://www.linkedin.com/in/mattdrummond" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on LinkedIn">
-      <img src="<?= BASE_URL ?>public/images/linkedin_logo.webp" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
-    </a>
-  </div>
+      <a href="https://www.linkedin.com/in/mattdrummond" target="_blank" rel="noopener noreferrer" aria-label="Visit Matt on LinkedIn">
+        <img src="<?= BASE_URL ?>public/images/linkedin_logo.webp" alt="" class="h-6 xmid:h-8 hover:opacity-50" />
+      </a>
+    </div>
   </section>
 
   <?php // Skills ?>
