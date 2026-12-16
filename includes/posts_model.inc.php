@@ -17,7 +17,7 @@ function get_blog_posts(object $pdo, bool $trashed = false): array
 function get_blog_post(object $pdo, int $id): ?array
 {
 
-    $query = "SELECT id, title, body, status, featured_image, featured_image_alt, featured_image_caption FROM blog_posts WHERE id = :id AND trashed_at IS NULL;";
+    $query = "SELECT id, title, body, status, published_at, featured_image, featured_image_alt, featured_image_caption FROM blog_posts WHERE id = :id AND trashed_at IS NULL;";
 
     $stmt = $pdo->prepare($query);
     $stmt->bindParam(":id", $id, PDO::PARAM_INT); // Use PARAM_INT whenever a number is expected  
@@ -115,6 +115,17 @@ function get_published_post(object $pdo, int $id): ?array
 
     $post = $stmt->fetch();
     return $post ?: null;
+}
+
+function get_display_name(object $pdo, int $userId): ?string
+{
+    $query = "SELECT display_name FROM users WHERE id = :id;";
+    $stmt = $pdo->prepare($query);
+    $stmt->bindParam(":id", $userId, PDO::PARAM_INT); // Use PARAM_INT whenever a number is expected
+    $stmt->execute();
+
+    $displayName = $stmt->fetchColumn();
+    return $displayName ?: null;
 }
 
 function get_published_posts(object $pdo): array 
