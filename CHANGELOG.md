@@ -4,6 +4,11 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-17
+
+### Added
+- A Preview button in the post editor, which opens the post in a new tab as it will look on the site, without saving it
+
 ### Changed
 - The home page's Visit Me box is as wide as the bio on phones and tablets too, and its heading matches the other section headings
 - The GitHub Activity heading is centered on desktop
@@ -92,7 +97,8 @@ First public release at [matt-the.dev](https://matt-the.dev/). Earlier developme
 - Passwords hashed with `password_hash()`, hardened session cookies, and login attempt limiting
 - Uploaded images are checked by their real file type and size and saved under random names
 
-[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.6...HEAD
+[Unreleased]: https://github.com/mattdrmmnd/blog-cms/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.6...v0.3.0
 [0.2.6]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/mattdrmmnd/blog-cms/compare/v0.2.3...v0.2.4

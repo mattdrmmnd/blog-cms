@@ -22,6 +22,7 @@ Built with help from Claude Code, which I used for explanations, planning and co
 - **Public site:** home page with Recent Posts and one pinned post, post list, single post pages with featured images, a share button and "More posts", and a reading list page
 - **Social cards:** a shared post link shows its title, excerpt and featured image on X and other sites
 - **Post editor:** one form for new and existing posts, with drafts, publish, update and unpublish, and a session keep-alive while typing
+- **Preview:** a button in the post editor opens the post in a new tab as it will look on the site, without saving it; the preview and the public page share the same markup
 - **Markdown:** post bodies are written in Markdown and converted with `league/commonmark` in safe mode, so typed HTML shows as text and `javascript:` links are removed; excerpts and meta descriptions are plain text
 - **Featured images:** upload, replace or remove, with type and size checks and random file names; old files are deleted when they're no longer used
 - **Post management:** trash, restore and permanent delete, and pinning a post to the top of Recent Posts
@@ -31,9 +32,8 @@ Built with help from Claude Code, which I used for explanations, planning and co
 
 ### Planned
 In this order:
-1. **v0.3.0:** a working Preview button in the post editor, which shows the post exactly as it will look on the site, without saving it
-2. **v0.4.0:** reading posts (database table, admin form, public page)
-3. Pagination on the post list, once there are more than about 10 posts
+1. **v0.4.0:** reading posts (database table, admin form, public page)
+2. Pagination on the post list, once there are more than about 10 posts
 
 After that, user management, access requests and site settings, released as they're finished on the way to v1.0.0. Also planned:
 - Categories and comments tables
