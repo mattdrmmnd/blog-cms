@@ -34,9 +34,9 @@ require __DIR__ . '/includes/head.php';
 
 ?>
 
-    <?php // Footer - flex-1 used in conjunction with body flex to push content downward ?>
-    <?php // footer must be under this div ?>
-    <div class="flex-1">
+  <?php // Footer - flex-1 used in conjunction with body flex to push content downward ?>
+  <?php // footer must be under this div ?>
+  <div class="flex-1">
 
     <?php require __DIR__ . '/includes/header.php'; ?>
 
