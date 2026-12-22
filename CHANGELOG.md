@@ -4,6 +4,9 @@ All notable changes to the site are listed here, newest first. The format is bas
 
 ## [Unreleased]
 
+### Changed
+- The admin login box is centered vertically on tall screens
+
 ## [0.3.0] - 2026-12-17
 
 ### Added

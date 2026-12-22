@@ -24,11 +24,12 @@ require __DIR__ . '/../includes/head.php';
 
     <?php // Footer - flex-1 used in conjunction with body flex to push content downward ?>
     <?php // footer must be under this div ?>
-    <div class="flex-1 relative z-10">
+    <?php // flex flex-col lets the section's my-auto center it between the header and the footer ?>
+    <div class="flex-1 relative z-10 flex flex-col">
 
         <?php require __DIR__ . '/../includes/auth_header.php'; ?>
 
-        <section class="max-w-sm mx-auto mt-3 p-5">
+        <section class="w-full max-w-sm mx-auto my-auto p-5">
         <div class="min-h-full bg-black/50 rounded-4xl p-7">
 
             <div class="flex flex-col gap-3 items-center">
