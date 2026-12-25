@@ -33,9 +33,11 @@ Built with help from Claude Code, which I used for explanations, planning and co
 ### Planned
 In this order:
 1. **v0.4.0:** reading posts (database table, admin form, public page)
-2. Pagination on the post list, once there are more than about 10 posts
+2. **v0.5.0:** a light theme with a toggle, on the public pages first and then in the admin
 
-After that, user management, access requests and site settings, released as they're finished on the way to v1.0.0. Also planned:
+Pagination on the post list comes once there are more than about 10 posts.
+
+After v0.5.0 come user management, access requests and site settings, released as they're finished on the way to v1.0.0. Also planned:
 - Categories and comments tables
 - JSON endpoints for features that don't reload the page (e.g. draft autosave)
 
